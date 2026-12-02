@@ -5,9 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9558d572-adcb-48bc-8491-a6e088eff4a7" name="Changes" comment="Se restablece ide">
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/resources/com/democracy/hhrr/infrastructure/repository/mybatis/r2dbc/mappers/PersonMapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/resources/com/democracy/hhrr/infrastructure/repository/mybatis/r2dbc/mappers/PersonMapper.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/resources/db/master.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/resources/db/master.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/ElectoralCourt/src/main/java/com/democracy/electoral_court/infrastructure/repository/mybatis/r2dbc/dynamic/InvestigationResultDynamicMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/ElectoralCourt/src/main/java/com/democracy/electoral_court/infrastructure/repository/mybatis/r2dbc/dynamic/InvestigationResultDynamicMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/ElectoralCourt/src/main/java/com/democracy/electoral_court/infrastructure/repository/mybatis/r2dbc/support/InvestigationResultDynamicSqlSupport.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/ElectoralCourt/src/main/java/com/democracy/electoral_court/infrastructure/repository/mybatis/r2dbc/support/InvestigationResultDynamicSqlSupport.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/ElectoralCourt/src/main/resources/com/democracy/electoral_court/infrastructure/repository/mybatis/r2dbc/mappers/InvestigationResultMapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/ElectoralCourt/src/main/resources/com/democracy/electoral_court/infrastructure/repository/mybatis/r2dbc/mappers/InvestigationResultMapper.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/ElectoralCourt/src/main/resources/db/changelog/tables/00000000000001_initial_schema.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/ElectoralCourt/src/main/resources/db/changelog/tables/00000000000001_initial_schema.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/config/SecurityConfiguration.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/config/SecurityConfiguration.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -44,7 +49,7 @@
     &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
     &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
     &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;reference.projectsettings.compiler.javacompiler&quot;
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.repository.indices&quot;
   }
 }</component>
   <component name="RecentsManager">
@@ -60,7 +65,7 @@
       <recent name="com.democracy.electoral_court.infrastructure.repository.mybatis.r2dbc.support" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.HumanResourcesApplication">
+  <component name="RunManager" selected="Application.ElectoralCourtApplication">
     <configuration name="AccountingApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.democracy.accounting.AccountingApplication" />
       <module name="accounting" />
@@ -128,8 +133,8 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.HumanResourcesApplication" />
         <item itemvalue="Application.ElectoralCourtApplication" />
+        <item itemvalue="Application.HumanResourcesApplication" />
         <item itemvalue="Application.AccountingApplication" />
         <item itemvalue="Application.ApiGatewayApplication" />
         <item itemvalue="Application.DiscoveryServerApplication" />
@@ -185,7 +190,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795640065941</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="Se restablece ide">
+      <option name="closed" value="true" />
+      <created>1795710059237</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1795710059237</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="UnknownFeatures">

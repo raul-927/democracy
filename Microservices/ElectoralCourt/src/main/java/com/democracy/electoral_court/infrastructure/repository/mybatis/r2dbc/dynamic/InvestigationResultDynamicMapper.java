@@ -119,6 +119,13 @@ public interface InvestigationResultDynamicMapper extends CommonSelectMapper {
                         str.orderBy(cedula);
                     }
             return str;
-        });
+        })
+                .doOnError( err ->{
+                    try{
+                        throw new RuntimeException("SE ENVIA ERROR RuntimeException");
+                    }catch (R2dbcBadGrammarException s){
+                        throw new R2dbcBadGrammarException("SE ENVIA ERROR R2dbcBadGrammarException");
+                    }
+                });
     }
 }
