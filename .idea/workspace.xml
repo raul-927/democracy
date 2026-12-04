@@ -5,13 +5,33 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9558d572-adcb-48bc-8491-a6e088eff4a7" name="Changes" comment="Se ajusta sangria en código">
+      <change afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/config/Neo4jConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/repository/neo4j/StreetN4jRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/resources/application.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/jarRepositories.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/HumanResourcesApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/HumanResourcesApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/domain/models/Street.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/domain/models/Street.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/web/rest/CityController.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/web/rest/CityController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/web/rest/CityNeighController.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/web/rest/CityNeighController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/web/rest/StreetController.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/web/rest/StreetController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/resources/bootstrap.properties" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/resources/bootstrap.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -35,19 +55,23 @@
     "Application.DiscoveryServerApplication.executor": "Run",
     "Application.ElectoralCourtApplication.executor": "Run",
     "Application.HumanResourcesApplication.executor": "Run",
+    "Maven.HumanResources [clean,install,-U].executor": "Run",
+    "Maven.HumanResources [clean,install].executor": "Run",
+    "Maven.apigateway [clean,install,-U].executor": "Run",
     "Maven.apigateway [clean,install].executor": "Run",
     "Maven.apigateway [clean,instalol].executor": "Run",
     "Maven.apigateway [clean].executor": "Run",
+    "Maven.democracy [clean,install,-DskipTests].executor": "Run",
     "Maven.democracy [clean,install].executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "develop",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/media/raul/000DE75E000B6C56/DESARROLLO/repository/demo",
+    "last_opened_file_path": "/media/raul/000DE75E000B6C56/DESARROLLO/repository/java/democracy/Microservices/HumanResources/pom.xml",
     "project.structure.last.edited": "SDKs",
     "project.structure.proportion": "0.0",
     "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "de.liebki.myollamaenhancer.MyOllamaEnhancerSettings"
+    "settings.editor.selected.configurable": "MavenSettings"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -67,7 +91,9 @@
     <option name="myCommands">
       <command value="mvn clean" />
       <command value="mvn clean instalol" />
+      <command value="mvn clean install -DskipTests" />
       <command value="mvn clean install" />
+      <command value="mvn clean install -U" />
     </option>
   </component>
   <component name="RunManager" selected="Application.HumanResourcesApplication">
@@ -211,7 +237,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796230338940</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="Se ajusta sangria en código">
+      <option name="closed" value="true" />
+      <created>1796331069160</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1796331069160</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="UnknownFeatures">

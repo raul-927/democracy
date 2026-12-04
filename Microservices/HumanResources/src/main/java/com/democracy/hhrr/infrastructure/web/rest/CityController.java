@@ -4,6 +4,12 @@ package com.democracy.hhrr.infrastructure.web.rest;
 import com.democracy.hhrr.application.services.CityService;
 
 import com.democracy.hhrr.domain.models.City;
+import com.democracy.hhrr.domain.models.Street;
+import com.democracy.hhrr.infrastructure.repository.neo4j.StreetN4jRepository;
+import org.springframework.ai.chat.client.ChatClient;
+import org.springframework.ai.chat.prompt.PromptTemplate;
+import org.springframework.ai.document.Document;
+import org.springframework.ai.vectorstore.neo4j.Neo4jVectorStore;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.cloud.context.config.annotation.RefreshScope;
 import org.springframework.http.MediaType;
@@ -12,6 +18,8 @@ import reactor.core.publisher.Flux;
 import reactor.core.publisher.Mono;
 
 import java.util.List;
+import java.util.Map;
+import java.util.stream.Collectors;
 
 @RestController
 @RequestMapping("/humanresources/city")
@@ -20,7 +28,6 @@ public class CityController {
 
     @Autowired
     private CityService cityService;
-
 
     @PostMapping(
             value = "/select",
@@ -72,6 +79,4 @@ public class CityController {
     public Mono<Integer> deleteAddress(@PathVariable String cityId){
         return this.cityService.deleteCity(cityId);
     }
-
-
 }
