@@ -10,6 +10,5 @@ public interface CreateStreetIn {
 
     Mono<?> createStreet(Street street);
     Mono<?>createMultipleStreet(List<Street> streetList);
-
-
+    Mono<?> createMultipleStreetNode4J(List<Street> streetList);
 }

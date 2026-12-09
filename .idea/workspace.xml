@@ -5,19 +5,33 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9558d572-adcb-48bc-8491-a6e088eff4a7" name="Changes" comment="Se ajusta sangria en código">
-      <change afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/config/Neo4jConfig.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/repository/neo4j/StreetN4jRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/application/services/StreetService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/application/services/StreetServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/application/usecases/street/CreateStreetUseCase.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/application/usecases/street/SelectStreetUseCase.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/domain/enums/StreetType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/domain/models/Street.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/domain/ports/in/street/CreateStreetIn.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/domain/ports/in/street/SelectStreetIn.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/domain/ports/out/AiOut.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/domain/ports/out/StreetOut.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/infrastructure/adapters/AiAdapter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/infrastructure/adapters/StreetAdapter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/infrastructure/repository/neo4j/StreetN4jRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/infrastructure/web/rest/AiController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/application/services/AiService.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/jarRepositories.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/HumanResourcesApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/HumanResourcesApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/application/services/StreetService.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/application/services/StreetService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/application/services/StreetServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/application/services/StreetServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/application/usecases/street/CreateStreetUseCase.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/application/usecases/street/CreateStreetUseCase.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/domain/models/Street.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/domain/models/Street.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/web/rest/CityController.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/web/rest/CityController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/web/rest/CityNeighController.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/web/rest/CityNeighController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/domain/ports/in/street/CreateStreetIn.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/domain/ports/in/street/CreateStreetIn.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/domain/ports/out/StreetOut.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/domain/ports/out/StreetOut.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/adapters/StreetAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/adapters/StreetAdapter.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/web/rest/StreetController.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/web/rest/StreetController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/resources/bootstrap.properties" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/resources/bootstrap.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Microservices/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -50,6 +64,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Application.AccountingApplication.executor": "Run",
+    "Application.AiApplication.executor": "Run",
     "Application.ApiGatewayApplication.executor": "Run",
     "Application.ConfigServerApplication.executor": "Run",
     "Application.DiscoveryServerApplication.executor": "Run",
@@ -83,8 +98,11 @@
       <recent name="$PROJECT_DIR$/Microservices/ElectoralCourt/src/main/resources/db/changelog/tables" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
-      <recent name="com.democracy.electoral_court.infrastructure.repository.mybatis.r2dbc.dynamic" />
-      <recent name="com.democracy.electoral_court.infrastructure.repository.mybatis.r2dbc.support" />
+      <recent name="com.democracy.ai.domain.ports.in.street" />
+      <recent name="com.democracy.ai.application.services" />
+      <recent name="com.democracy.ai.infrastructure.repository.neo4j" />
+      <recent name="com.democracy.ai.domain.enums" />
+      <recent name="com.democracy.ai.domain.models" />
     </key>
   </component>
   <component name="RunAnythingCache">
@@ -96,7 +114,7 @@
       <command value="mvn clean install -U" />
     </option>
   </component>
-  <component name="RunManager" selected="Application.HumanResourcesApplication">
+  <component name="RunManager" selected="Application.AiApplication">
     <configuration name="AccountingApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.democracy.accounting.AccountingApplication" />
       <module name="accounting" />
@@ -110,12 +128,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ApiGatewayApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.democracy.apigateway.ApiGatewayApplication" />
-      <module name="apigateway" />
+    <configuration name="AiApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.democracy.ai.AiApplication" />
+      <module name="ai" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.democracy.apigateway.*" />
+          <option name="PATTERN" value="com.democracy.ai.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -123,12 +141,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="DiscoveryServerApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.democracy.discoveryserver.DiscoveryServerApplication" />
-      <module name="discoveryserver" />
+    <configuration name="ApiGatewayApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.democracy.apigateway.ApiGatewayApplication" />
+      <module name="apigateway" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.democracy.discoveryserver.*" />
+          <option name="PATTERN" value="com.democracy.apigateway.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -164,11 +182,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.AiApplication" />
         <item itemvalue="Application.HumanResourcesApplication" />
         <item itemvalue="Application.ElectoralCourtApplication" />
         <item itemvalue="Application.AccountingApplication" />
         <item itemvalue="Application.ApiGatewayApplication" />
-        <item itemvalue="Application.DiscoveryServerApplication" />
       </list>
     </recent_temporary>
   </component>
@@ -245,7 +263,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796331069160</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="Se ajusta sangria en código">
+      <option name="closed" value="true" />
+      <created>1796421737231</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1796421737231</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="UnknownFeatures">

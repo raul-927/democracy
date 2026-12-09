@@ -25,6 +25,7 @@
 		<module>HumanResources</module>
 		<module>ElectoralCourt</module>
 		<module>Accounting</module>
+		<module>Ai</module>
 	</modules>
 	<dependencyManagement>
 		<dependencies>

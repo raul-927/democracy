@@ -4,6 +4,7 @@ import com.democracy.hhrr.domain.models.Street;
 import com.democracy.hhrr.domain.ports.out.StreetOut;
 import com.democracy.hhrr.infrastructure.repository.mybatis.jdbc.mappers.StreetMapperSecuencial;
 import com.democracy.hhrr.infrastructure.repository.mybatis.r2dbc.mappers.StreetMapper;
+import com.democracy.hhrr.infrastructure.repository.neo4j.StreetN4jRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
 import reactor.core.publisher.Flux;
@@ -16,6 +17,9 @@ public class StreetAdapter implements StreetOut {
 
     @Autowired
     private StreetMapper streetMapper;
+
+    @Autowired
+    private StreetN4jRepository n4jRepository;
 
     @Autowired
     private StreetMapperSecuencial streetMapperSecuencial;
@@ -56,5 +60,11 @@ public class StreetAdapter implements StreetOut {
     @Override
     public List<Street> selectStreetSecuencia(Street street) {
         return streetMapperSecuencial.selectStreet(street);
+    }
+
+    @Override
+    public Mono<?> createMultipleStreetNode4J(List<Street> streetList) {
+        var returnValue = n4jRepository.saveAll(streetList);
+        return Mono.just(returnValue);
     }
 }

@@ -34,4 +34,15 @@ public class CreateStreetUseCase implements CreateStreetIn {
 
         return streetOut.createMultipleStreet(streetList);
     }
+
+    @Override
+    public Mono<?> createMultipleStreetNode4J(List<Street> streetList) {
+        streetList.forEach(
+                e ->{
+                    e.setStreetId(UUID.randomUUID().toString());
+                }
+        );
+        return streetOut.createMultipleStreetNode4J(streetList);
+    }
+
 }

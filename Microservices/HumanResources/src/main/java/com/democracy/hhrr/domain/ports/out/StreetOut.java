@@ -14,5 +14,6 @@ public interface StreetOut {
     Mono<Long> selectCount();
     Mono<Integer> updateStreet(Street street);
     List<Street> selectStreetSecuencia(Street street);
+    Mono<?> createMultipleStreetNode4J(List<Street> streetList);
 }
 

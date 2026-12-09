@@ -10,6 +10,7 @@ import org.springframework.ai.document.Document;
 import org.springframework.ai.vectorstore.neo4j.Neo4jVectorStore;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.cloud.context.config.annotation.RefreshScope;
+import org.springframework.data.neo4j.repository.Neo4jRepository;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
@@ -28,6 +29,8 @@ import java.util.stream.Collectors;
 @RequestMapping("/humanresources/street")
 @RefreshScope
 public class StreetController {
+
+
 
     private final ChatClient chatClient;
 
@@ -80,6 +83,14 @@ public class StreetController {
             produces = {MediaType.APPLICATION_JSON_VALUE})
     public Mono<?> insertMultiple(@RequestBody List<Street> street){
         return streetService.createMultipleStreet(street);
+    }
+
+    @PostMapping(
+            value="/insertnode",
+            consumes ={MediaType.APPLICATION_JSON_VALUE},
+            produces = {MediaType.APPLICATION_JSON_VALUE})
+    public Mono<?> insertMultipleNode4j(@RequestBody List<Street> street){
+        return streetService.createMultipleStreetNode4J(street);
     }
 
     @PutMapping(
@@ -137,4 +148,5 @@ public class StreetController {
         //call the LLM with the message and return the answer string (content)
         return chatClient.prompt(template).call().content();
     }
+
 }

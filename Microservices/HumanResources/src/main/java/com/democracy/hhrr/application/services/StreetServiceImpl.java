@@ -1,10 +1,7 @@
 package com.democracy.hhrr.application.services;
 
 import com.democracy.hhrr.domain.models.Street;
-import com.democracy.hhrr.domain.ports.in.street.CreateStreetIn;
-import com.democracy.hhrr.domain.ports.in.street.DeleteStreetIn;
-import com.democracy.hhrr.domain.ports.in.street.SelectStreetIn;
-import com.democracy.hhrr.domain.ports.in.street.UpdateStreetIn;
+import com.democracy.hhrr.domain.ports.in.street.*;
 import org.springframework.stereotype.Service;
 import reactor.core.publisher.Flux;
 import reactor.core.publisher.Mono;
@@ -63,5 +60,10 @@ public class StreetServiceImpl implements StreetService{
     @Override
     public Mono<Integer> updateStreet(Street street) {
         return this.updateStreetIn.updateStreet(street);
+    }
+
+    @Override
+    public Mono<?> createMultipleStreetNode4J(List<Street> streetList) {
+        return createStreetIn.createMultipleStreetNode4J(streetList);
     }
 }
