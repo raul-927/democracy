@@ -4,35 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9558d572-adcb-48bc-8491-a6e088eff4a7" name="Changes" comment="Se ajusta sangria en código">
-      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/application/services/StreetService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/application/services/StreetServiceImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/application/usecases/street/CreateStreetUseCase.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/application/usecases/street/SelectStreetUseCase.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/domain/enums/StreetType.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/domain/models/Street.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/domain/ports/in/street/CreateStreetIn.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/domain/ports/in/street/SelectStreetIn.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/domain/ports/out/AiOut.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/domain/ports/out/StreetOut.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/infrastructure/adapters/AiAdapter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/infrastructure/adapters/StreetAdapter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/infrastructure/repository/neo4j/StreetN4jRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/infrastructure/web/rest/AiController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/application/services/AiService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+    <list default="true" id="9558d572-adcb-48bc-8491-a6e088eff4a7" name="Changes" comment="Se crea AiMicroservice">
+      <change afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/infrastructure/config/Neo4jConfig.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/application/services/StreetService.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/application/services/StreetService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/application/services/StreetServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/application/services/StreetServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/application/usecases/street/CreateStreetUseCase.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/application/usecases/street/CreateStreetUseCase.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/domain/models/Street.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/domain/models/Street.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/domain/ports/in/street/CreateStreetIn.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/domain/ports/in/street/CreateStreetIn.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/domain/ports/out/StreetOut.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/domain/ports/out/StreetOut.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/adapters/StreetAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/adapters/StreetAdapter.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/web/rest/StreetController.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/HumanResources/src/main/java/com/democracy/hhrr/infrastructure/web/rest/StreetController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Microservices/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApiGateway/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ApiGateway/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/application/services/StreetServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/application/services/StreetServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/application/usecases/street/SelectStreetUseCase.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/application/usecases/street/SelectStreetUseCase.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/domain/ports/in/street/SelectStreetIn.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/domain/ports/in/street/SelectStreetIn.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/domain/ports/out/StreetOut.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/domain/ports/out/StreetOut.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/infrastructure/adapters/StreetAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/infrastructure/adapters/StreetAdapter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/infrastructure/repository/neo4j/StreetN4jRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/infrastructure/repository/neo4j/StreetN4jRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/infrastructure/web/rest/AiController.java" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/java/com/democracy/ai/infrastructure/web/rest/AiController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Microservices/Ai/src/main/resources/bootstrap.properties" beforeDir="false" afterPath="$PROJECT_DIR$/Microservices/Ai/src/main/resources/bootstrap.properties" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -61,34 +44,34 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.AccountingApplication.executor": "Run",
-    "Application.AiApplication.executor": "Run",
-    "Application.ApiGatewayApplication.executor": "Run",
-    "Application.ConfigServerApplication.executor": "Run",
-    "Application.DiscoveryServerApplication.executor": "Run",
-    "Application.ElectoralCourtApplication.executor": "Run",
-    "Application.HumanResourcesApplication.executor": "Run",
-    "Maven.HumanResources [clean,install,-U].executor": "Run",
-    "Maven.HumanResources [clean,install].executor": "Run",
-    "Maven.apigateway [clean,install,-U].executor": "Run",
-    "Maven.apigateway [clean,install].executor": "Run",
-    "Maven.apigateway [clean,instalol].executor": "Run",
-    "Maven.apigateway [clean].executor": "Run",
-    "Maven.democracy [clean,install,-DskipTests].executor": "Run",
-    "Maven.democracy [clean,install].executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "develop",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/media/raul/000DE75E000B6C56/DESARROLLO/repository/java/democracy/Microservices/HumanResources/pom.xml",
-    "project.structure.last.edited": "SDKs",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "MavenSettings"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.AccountingApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AiApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ApiGatewayApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ConfigServerApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DiscoveryServerApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ElectoralCourtApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.HumanResourcesApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.HumanResources [clean,install,-U].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.HumanResources [clean,install].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.apigateway [clean,install,-U].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.apigateway [clean,install].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.apigateway [clean,instalol].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.apigateway [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.democracy [clean,install,-DskipTests].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.democracy [clean,install].executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;develop&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/media/raul/000DE75E000B6C56/DESARROLLO/repository/java/democracy/Microservices/HumanResources/pom.xml&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;MavenSettings&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/Microservices/ElectoralCourt/src/main/resources/db/changelog/foreing_keys" />
@@ -98,11 +81,11 @@
       <recent name="$PROJECT_DIR$/Microservices/ElectoralCourt/src/main/resources/db/changelog/tables" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.democracy.ai.infrastructure.config" />
       <recent name="com.democracy.ai.domain.ports.in.street" />
       <recent name="com.democracy.ai.application.services" />
       <recent name="com.democracy.ai.infrastructure.repository.neo4j" />
       <recent name="com.democracy.ai.domain.enums" />
-      <recent name="com.democracy.ai.domain.models" />
     </key>
   </component>
   <component name="RunAnythingCache">
@@ -271,7 +254,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796421737231</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="Se crea AiMicroservice">
+      <option name="closed" value="true" />
+      <created>1796854098810</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1796854098810</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="UnknownFeatures">
@@ -294,6 +285,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Se restablece ide" />
     <MESSAGE value="Se ajusta sangria en código" />
-    <option name="LAST_COMMIT_MESSAGE" value="Se ajusta sangria en código" />
+    <MESSAGE value="Se crea AiMicroservice" />
+    <option name="LAST_COMMIT_MESSAGE" value="Se crea AiMicroservice" />
   </component>
 </project>

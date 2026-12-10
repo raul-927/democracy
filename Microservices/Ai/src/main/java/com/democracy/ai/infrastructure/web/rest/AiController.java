@@ -9,6 +9,7 @@ import org.springframework.ai.vectorstore.neo4j.Neo4jVectorStore;
 import org.springframework.cloud.context.config.annotation.RefreshScope;
 import org.springframework.http.MediaType;
 import org.springframework.web.bind.annotation.*;
+import reactor.core.publisher.Flux;
 import reactor.core.publisher.Mono;
 
 import java.util.List;
@@ -40,10 +41,12 @@ public class AiController {
         return streetService.createMultipleStreetNode4J(street);
     }
 
-    private String getIAdemo(@RequestParam String searchPhrase){
+    @GetMapping(value="/prompt",
+            produces = {MediaType.APPLICATION_JSON_VALUE})
+    public String getIAdemo(@RequestParam String searchPhrase){
         String prompt = """
-            You are a book expert providing recommendations from high-quality book information in the CONTEXT section.
-            Please summarize the books provided in the context section.
+            You are a street expert providing recommendations from high-quality street information in the CONTEXT section.
+            Please summarize the streets provided in the context section.
             
             CONTEXT:
             {context}
@@ -63,6 +66,18 @@ public class AiController {
 
         //call the LLM with the message and return the answer string (content)
         return chatClient.prompt(template).call().content();
+    }
+
+    @GetMapping(value="/streetAll",
+            produces = {MediaType.APPLICATION_JSON_VALUE})
+    List<Street> findAll(){
+        return streetService.findAll();
+    }
+
+    @GetMapping(value="/count",
+            produces = {MediaType.APPLICATION_JSON_VALUE})
+    Integer selectCount(){
+        return streetService.selectCount();
     }
 }
 

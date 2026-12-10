@@ -4,6 +4,7 @@ import com.democracy.ai.domain.models.Street;
 import com.democracy.ai.domain.ports.in.street.SelectStreetIn;
 import com.democracy.ai.domain.ports.out.StreetOut;
 import org.springframework.stereotype.Component;
+import reactor.core.publisher.Flux;
 
 import java.util.List;
 
@@ -19,5 +20,15 @@ public class SelectStreetUseCase implements SelectStreetIn {
     @Override
     public List<Street> findStreetsNeo4j(List<String> streets) {
         return streetOut.findStreetsNeo4j(streets);
+    }
+
+    @Override
+    public List<Street> findAll() {
+        return streetOut.findAll();
+    }
+
+    @Override
+    public Integer selectCount() {
+        return streetOut.selectCount();
     }
 }

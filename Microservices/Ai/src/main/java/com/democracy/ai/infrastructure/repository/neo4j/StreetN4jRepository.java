@@ -9,9 +9,17 @@ import java.util.List;
 
 @EnableNeo4jRepositories
 public interface StreetN4jRepository extends Neo4jRepository<Street, String> {
-    @Query("MATCH (b:Book)<-[rel:WRITTEN_FOR]-(r:Review) " +
-            "WHERE r.id IN $reviewIds " +
-            "OPTIONAL MATCH (b)<-[rel2:AUTHORED]-(a:Author) " +
-            "RETURN b, collect(rel), collect(r), collect(rel2), collect(a);")
+    @Query("MATCH (s:Street)\n" +
+            "WHERE s.streetId IN $reviewIds\n" +
+            "RETURN s\n")
     List<Street> findStreets(List<String> reviewIds);
+
+
+    @Query("MATCH (s:Street)\n" +
+            "RETURN s\n")
+    List<Street>findAll();
+
+    @Query("MATCH (s:Street)\n" +
+            "RETURN count(s) AS totalRegistros\n")
+    Integer selectCount();
 }

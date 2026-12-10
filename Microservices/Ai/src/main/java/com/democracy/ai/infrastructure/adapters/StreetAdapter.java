@@ -36,4 +36,14 @@ public class StreetAdapter implements StreetOut {
     public List<Street> findStreetsNeo4j(List<String> streets) {
         return n4jRepository.findStreets(streets);
     }
+
+    @Override
+    public List<Street> findAll() {
+        return n4jRepository.findAll();
+    }
+
+    @Override
+    public Integer selectCount() {
+        return n4jRepository.selectCount();
+    }
 }

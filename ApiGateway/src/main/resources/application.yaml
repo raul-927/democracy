@@ -71,6 +71,11 @@ spring:
         uri: lb://COUNTABILITY-ORCHESTRATOR
         predicates:
           - Path=/countabilityorchestrator/**
+      routes[12]:
+        id: ai
+        uri: lb://AI
+        predicates:
+          - Path=/ai/**
       default-filters: TokenRelay
   security:
     oauth2:

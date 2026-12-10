@@ -40,4 +40,16 @@ public class StreetServiceImpl implements StreetService{
     public List<Street> findStreetsNeo4j(List<String> streets) {
         return selectStreetIn.findStreetsNeo4j(streets);
     }
+
+    @Override
+    public List<Street> findAll() {
+        return selectStreetIn.findAll();
+    }
+
+    @Override
+    public Integer selectCount() {
+        return selectStreetIn.selectCount();
+    }
+
+
 }
