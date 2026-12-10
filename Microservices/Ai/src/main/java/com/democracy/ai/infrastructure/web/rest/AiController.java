@@ -54,12 +54,14 @@ public class AiController {
             {searchPhrase}
             """;
         List<Document> results = vectorStore.similaritySearch(searchPhrase);
-        List<Street> streetList = streetService.findStreetsNeo4j(results.stream().map(Document::getId).toList());
+        List<Street> streetList = streetService.findAll();
 
         var template = new PromptTemplate(prompt).create(
                 Map.of("context", streetList.stream().map(Street::toString).collect(Collectors.joining("\n")),
                         "searchPhrase", searchPhrase)
         );
+        System.out.println("RESULTS: "+results);
+        System.out.println("LISTA: "+streetList);
         System.out.println("----- PROMPT -----");
         System.out.println(template);
 

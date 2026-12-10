@@ -269,7 +269,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796941999142</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="Se crea AiMicroservice">
+      <option name="closed" value="true" />
+      <created>1796942007397</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1796942007397</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="UnknownFeatures">
