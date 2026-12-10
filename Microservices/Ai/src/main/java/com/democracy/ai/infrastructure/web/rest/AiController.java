@@ -45,8 +45,7 @@ public class AiController {
             produces = {MediaType.APPLICATION_JSON_VALUE})
     public String getIAdemo(@RequestParam String searchPhrase){
         String prompt = """
-            You are a street expert providing recommendations from high-quality street information in the CONTEXT section.
-            Please summarize the streets provided in the context section.
+            Tu eres un experto en las calles, responde referenciando las respuestas en este CONTEXT.
             
             CONTEXT:
             {context}
@@ -65,6 +64,7 @@ public class AiController {
         System.out.println(template);
 
         //call the LLM with the message and return the answer string (content)
+        //System.out.println(chatClient.prompt(template).call().content());
         return chatClient.prompt(template).call().content();
     }
 
